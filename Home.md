@@ -4,4 +4,4 @@
 
 | モジュール  | 概要 |
 |---------|---------|
-| caches | モジュールやアプリ間でデータのやりとりを行うためのモジュール |
+| [caches](https://github.com/mpsamurai/neochi-core/wiki/cashes) | モジュールやアプリ間でデータのやりとりを行うためのモジュール |
